@@ -3,8 +3,9 @@
 使用 Nand 創造其他閘(ex:not,or...等)
 
 
-.\HardwareSimulator.sh 使用終端機打開此檔案 (window版)
-./HardwareSimulator.sh (Mac版)
+     .\HardwareSimulator.sh 使用終端機打開此檔案 (window版)
+
+     ./HardwareSimulator.sh (Mac版)
 
 chmod 777 HardwareSimulator.sh 將執行權限打開
 
