@@ -13,6 +13,7 @@
 
   * tst測試檔，用於測試，可跑出整個過程。
 
+
     (在晶片檔做更改，然後用Hardware Simulator用測試檔做測試)
 
     (Hardware Simulator 打開 file 選取 Load Script 執行測試檔)
