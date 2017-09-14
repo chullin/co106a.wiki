@@ -7,11 +7,11 @@
 
      ./HardwareSimulator.sh (Mac版)
 
-  chmod 777 HardwareSimulator.sh 將執行權限打開
+  * chmod 777 HardwareSimulator.sh 將執行權限打開
 
-  hdl晶片檔，只能輸入指令，然後跑出結果。
+  * hdl晶片檔，只能輸入指令，然後跑出結果。
 
-  tst測試檔，用於測試，可跑出整個過程。
+  * tst測試檔，用於測試，可跑出整個過程。
 
     (在晶片檔做更改，然後用Hardware Simulator用測試檔做測試)
 
