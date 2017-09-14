@@ -23,4 +23,16 @@
 
   將nand轉換成not
 
+a.NOT GATE		1個NATE GATE可當反向用
+
+
   參考觀念 : https://market.cloud.edu.tw/content/vocation/control/tp_nh/logic/ch6/p3.htm
+
+
+#### github 指令
+```
+git add -A 只要修改都重新加入
+git commit -m "finish Not.hdl" 將更新差異記住，記住後放在自己的硬碟裡面
+git push origin master 將檔案上傳到github做更新
+histery 將剛執行的動作全數列出
+```
