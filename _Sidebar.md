@@ -1,1 +1,1 @@
-[第一周](https://github.com/chullin/co106a/wiki/%E9%99%B3%E6%86%B2%E5%84%84-'s-%E5%AD%B8%E7%BF%92%E5%B1%A5%E6%AD%B7)
+[第一周](Week1.md)
