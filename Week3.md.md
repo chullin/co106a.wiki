@@ -12,6 +12,7 @@
   1   0     0   1
 
   1   1     1   0
+
 sum = a XOR b
 
 carry = ab
@@ -36,6 +37,7 @@ carry = ab
   1   1   0     1   0
 
   1   1   1     1   1
+
 sum = a XOR b XOR c
 
 carry = ab + ac + bc
